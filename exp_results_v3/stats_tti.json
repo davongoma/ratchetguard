@@ -1,0 +1,282 @@
+{
+  "WUSTL-EHMS-2020": {
+    "rahmati_ema": {
+      "mrd_n": 20,
+      "base_n": 20,
+      "mrd_mean": 1.15,
+      "mrd_sd": 0.8127277008872491,
+      "mrd_median": 1.0,
+      "mrd_iqr": [
+        0.75,
+        2.0
+      ],
+      "base_mean": 8.15,
+      "base_sd": 4.145701642094274,
+      "base_median": 9.0,
+      "base_iqr": [
+        8.0,
+        9.25
+      ],
+      "U_two": 52.5,
+      "p_two_sided": 5.586297648700813e-05,
+      "U_less": 52.5,
+      "p_one_sided_less": 2.7931488243504065e-05,
+      "cliffs_delta": -0.7375
+    },
+    "priroagg": {
+      "mrd_n": 20,
+      "base_n": 20,
+      "mrd_mean": 1.15,
+      "mrd_sd": 0.8127277008872491,
+      "mrd_median": 1.0,
+      "mrd_iqr": [
+        0.75,
+        2.0
+      ],
+      "base_mean": 10.7,
+      "base_sd": 8.105228981472717,
+      "base_median": 11.5,
+      "base_iqr": [
+        0.0,
+        17.0
+      ],
+      "U_two": 105.0,
+      "p_two_sided": 0.00921256313003512,
+      "U_less": 105.0,
+      "p_one_sided_less": 0.00460628156501756,
+      "cliffs_delta": -0.475
+    },
+    "alignins": {
+      "mrd_n": 20,
+      "base_n": 20,
+      "mrd_mean": 1.15,
+      "mrd_sd": 0.8127277008872491,
+      "mrd_median": 1.0,
+      "mrd_iqr": [
+        0.75,
+        2.0
+      ],
+      "base_mean": 11.55,
+      "base_sd": 10.71877349621485,
+      "base_median": 21.0,
+      "base_iqr": [
+        0.0,
+        21.0
+      ],
+      "U_two": 157.5,
+      "p_two_sided": 0.23712875370503073,
+      "U_less": 157.5,
+      "p_one_sided_less": 0.11856437685251536,
+      "cliffs_delta": -0.2125
+    },
+    "lasa": {
+      "mrd_n": 20,
+      "base_n": 20,
+      "mrd_mean": 1.15,
+      "mrd_sd": 0.8127277008872491,
+      "mrd_median": 1.0,
+      "mrd_iqr": [
+        0.75,
+        2.0
+      ],
+      "base_mean": 1.7,
+      "base_sd": 2.202868942753374,
+      "base_median": 2.0,
+      "base_iqr": [
+        0.0,
+        2.0
+      ],
+      "U_two": 187.5,
+      "p_two_sided": 0.729533683172723,
+      "U_less": 187.5,
+      "p_one_sided_less": 0.3647668415863615,
+      "cliffs_delta": -0.0625
+    },
+    "masa": {
+      "mrd_n": 20,
+      "base_n": 20,
+      "mrd_mean": 1.15,
+      "mrd_sd": 0.8127277008872491,
+      "mrd_median": 1.0,
+      "mrd_iqr": [
+        0.75,
+        2.0
+      ],
+      "base_mean": 2.4,
+      "base_sd": 2.479388719231543,
+      "base_median": 2.0,
+      "base_iqr": [
+        2.0,
+        2.0
+      ],
+      "U_two": 122.0,
+      "p_two_sided": 0.022098554287305,
+      "U_less": 122.0,
+      "p_one_sided_less": 0.0110492771436525,
+      "cliffs_delta": -0.39
+    },
+    "fltrust": {
+      "mrd_n": 20,
+      "base_n": 20,
+      "mrd_mean": 1.15,
+      "mrd_sd": 0.8127277008872491,
+      "mrd_median": 1.0,
+      "mrd_iqr": [
+        0.75,
+        2.0
+      ],
+      "base_mean": 14.25,
+      "base_sd": 8.902246907382429,
+      "base_median": 21.0,
+      "base_iqr": [
+        7.75,
+        21.0
+      ],
+      "U_two": 70.0,
+      "p_two_sided": 0.00032255835857621833,
+      "U_less": 70.0,
+      "p_one_sided_less": 0.00016127917928810916,
+      "cliffs_delta": -0.65
+    }
+  },
+  "TON_IoT": {
+    "rahmati_ema": {
+      "mrd_n": 20,
+      "base_n": 20,
+      "mrd_mean": 0.95,
+      "mrd_sd": 0.5104177855340405,
+      "mrd_median": 1.0,
+      "mrd_iqr": [
+        1.0,
+        1.0
+      ],
+      "base_mean": 12.45,
+      "base_sd": 2.163695668842645,
+      "base_median": 12.0,
+      "base_iqr": [
+        11.0,
+        13.25
+      ],
+      "U_two": 0.0,
+      "p_two_sided": 2.7571702907465996e-08,
+      "U_less": 0.0,
+      "p_one_sided_less": 1.3785851453732998e-08,
+      "cliffs_delta": -1.0
+    },
+    "priroagg": {
+      "mrd_n": 20,
+      "base_n": 20,
+      "mrd_mean": 0.95,
+      "mrd_sd": 0.5104177855340405,
+      "mrd_median": 1.0,
+      "mrd_iqr": [
+        1.0,
+        1.0
+      ],
+      "base_mean": 19.95,
+      "base_sd": 4.695742752749559,
+      "base_median": 21.0,
+      "base_iqr": [
+        21.0,
+        21.0
+      ],
+      "U_two": 18.5,
+      "p_two_sided": 9.108956137723417e-08,
+      "U_less": 18.5,
+      "p_one_sided_less": 4.5544780688617085e-08,
+      "cliffs_delta": -0.9075
+    },
+    "alignins": {
+      "mrd_n": 20,
+      "base_n": 20,
+      "mrd_mean": 0.95,
+      "mrd_sd": 0.5104177855340405,
+      "mrd_median": 1.0,
+      "mrd_iqr": [
+        1.0,
+        1.0
+      ],
+      "base_mean": 17.85,
+      "base_sd": 7.693298519182989,
+      "base_median": 21.0,
+      "base_iqr": [
+        21.0,
+        21.0
+      ],
+      "U_two": 55.5,
+      "p_two_sided": 2.889332703555712e-05,
+      "U_less": 55.5,
+      "p_one_sided_less": 1.444666351777856e-05,
+      "cliffs_delta": -0.7225
+    },
+    "lasa": {
+      "mrd_n": 20,
+      "base_n": 20,
+      "mrd_mean": 0.95,
+      "mrd_sd": 0.5104177855340405,
+      "mrd_median": 1.0,
+      "mrd_iqr": [
+        1.0,
+        1.0
+      ],
+      "base_mean": 1.5,
+      "base_sd": 0.8885233166386386,
+      "base_median": 2.0,
+      "base_iqr": [
+        1.5,
+        2.0
+      ],
+      "U_two": 107.5,
+      "p_two_sided": 0.007388525287819134,
+      "U_less": 107.5,
+      "p_one_sided_less": 0.003694262643909567,
+      "cliffs_delta": -0.4625
+    },
+    "masa": {
+      "mrd_n": 20,
+      "base_n": 20,
+      "mrd_mean": 0.95,
+      "mrd_sd": 0.5104177855340405,
+      "mrd_median": 1.0,
+      "mrd_iqr": [
+        1.0,
+        1.0
+      ],
+      "base_mean": 1.7,
+      "base_sd": 0.7326950970650465,
+      "base_median": 2.0,
+      "base_iqr": [
+        2.0,
+        2.0
+      ],
+      "U_two": 72.5,
+      "p_two_sided": 0.0001737190106608006,
+      "U_less": 72.5,
+      "p_one_sided_less": 8.68595053304003e-05,
+      "cliffs_delta": -0.6375
+    },
+    "fltrust": {
+      "mrd_n": 20,
+      "base_n": 20,
+      "mrd_mean": 0.95,
+      "mrd_sd": 0.5104177855340405,
+      "mrd_median": 1.0,
+      "mrd_iqr": [
+        1.0,
+        1.0
+      ],
+      "base_mean": 19.95,
+      "base_sd": 4.695742752749559,
+      "base_median": 21.0,
+      "base_iqr": [
+        21.0,
+        21.0
+      ],
+      "U_two": 18.5,
+      "p_two_sided": 9.108956137723417e-08,
+      "U_less": 18.5,
+      "p_one_sided_less": 4.5544780688617085e-08,
+      "cliffs_delta": -0.9075
+    }
+  }
+}

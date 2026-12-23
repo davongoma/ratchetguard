@@ -1,0 +1,27 @@
+{
+  "frozen_hyperparameters": {
+    "tau": 0.7,
+    "eta": 0.45,
+    "kappa": 3.0,
+    "lam_decay": 0.5
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "num_clients": 20,
+  "dirichlet_alpha": 0.5,
+  "rounds": 35,
+  "hijack_round": 15,
+  "srht_m": 64,
+  "mlp_hidden_dim": 32,
+  "ton_iot_subsample": 40000,
+  "wustl_full_rows": 16318,
+  "datasets": [
+    "WUSTL-EHMS-2020.zip",
+    "TON_IoT.zip"
+  ]
+}
